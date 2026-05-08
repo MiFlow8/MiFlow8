@@ -1,16 +1,24 @@
-## Hi there 👋
-
-<!--
-**MiFlow8/MiFlow8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Olá! Eu sou Milena 👋
+ 
+## 🚀 Sobre mim
+Sou estudante de Engenharia de Software e desenvolvedora em formação, apaixonada por tecnologia e desenvolvimento de software.
+ 
+Atualmente estudo:
+- Java
+- Git e GitHub
+- Programação Orientada a Objetos (POO)
+- Collections Framework
+ 
+## 💻 Tecnologias
+- Java
+- Git
+- GitHub
+ 
+## 📚 Atualmente aprendendo
+- Desenvolvimento Back-end
+- Boas práticas de programação
+- Estruturas de dados em Java
+- Spring Boot
+ 
+## 📫 Contato
+- Email: milenafernandes829@gmail.com
